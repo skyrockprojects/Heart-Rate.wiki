@@ -5,7 +5,7 @@ Normal steps you will need to build a full heart rate app with sensor:
 1. [Download](https://github.com/skyrockprojects/Heart-Rate/archive/master.zip) all Heart-Rate files
 2. Build [heart rate sensor](https://github.com/skyrockprojects/Heart-Rate/wiki/Introduction-to-Heart-Rate-Sensor) on Arduino with [wifi sensor](https://github.com/skyrockprojects/IOToThingSpeak/wiki/Arduino-to-Thingspeak)
 3. Open heartToSpeak.ino in Arduino and upload the code to port    
-4. Upload heartToApp.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)  
+4. Upload heartToApp2.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)  
 5. Embulate
 
 
@@ -26,7 +26,7 @@ The things you should learn from it's note are where you can change:
 [heartToSpeak.ino](https://github.com/skyrockprojects/Heart-Rate/blob/master/heartToSpeak/heartToSpeak.ino)    
 [ESP8266.cpp](https://github.com/skyrockprojects/Heart-Rate/blob/master/heartToSpeak/ESP8266.cpp)
 
-## 4. Upload heartToApp.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)    
+## 4. Upload heartToApp2.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)    
 If you are looking for API KEY, here is the previous lesson information([Introduction to APIs](https://github.com/skyrockprojects/IOToThingSpeak/wiki/Introduction-to-APIs)).    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image02.png)    
 We want to use APP to get data from Thingspeak, so we use GET from "[Get a Channel Feed](https://raw.githubusercontent.com/skyrockprojects/IOToThingSpeak/master/images/ts_3.png)".    
