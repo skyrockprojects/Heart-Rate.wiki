@@ -27,6 +27,7 @@ The things you should learn from it's note are where you can change:
 [ESP8266.cpp](https://github.com/skyrockprojects/Heart-Rate/blob/master/heartToSpeak/ESP8266.cpp)
 
 ## 4. Upload heartToApp.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)    
+If you are looking for API KEY, here is the previous lesson information([Introduction to APIs](https://github.com/skyrockprojects/IOToThingSpeak/wiki/Introduction-to-APIs)).    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image02.png)    
 We want to use APP to get data from Thingspeak, so we use GET from "Get a Channel Feed".    
 
