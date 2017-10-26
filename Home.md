@@ -28,5 +28,4 @@ Normal steps you will need to build a full heart rate app with sensor:
 
 
 ## 5. Emulate    
-Windows:
-iOS:
+[Install emulate](http://appinventor.mit.edu/explore/ai2/setup-emulator.html)
