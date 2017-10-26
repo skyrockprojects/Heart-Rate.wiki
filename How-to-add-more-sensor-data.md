@@ -7,3 +7,5 @@ heartToSpeak.ino
 ESP8266.cpp    
 
 ## 3. Modify APP
+Because Update....
+So .....we don't need to 
