@@ -34,5 +34,8 @@ We want to use APP to get data from Thingspeak, so we use GET from "[Get a Chann
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image03.png)    
 We see response codes is 200 means success, and the other number represent different situation.    
 More detail on [3.6 Response Codes](http://www.jsonrpc.org/historical/json-rpc-over-http.html)    
+
+And using variable to get data from list index 3.
+
 ## 5. Emulate    
 [How to install emulate](http://appinventor.mit.edu/explore/ai2/setup-emulator.html)
