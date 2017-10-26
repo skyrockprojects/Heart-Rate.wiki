@@ -22,7 +22,7 @@ Normal steps you will need to build a full heart rate app with sensor:
 You will need to install [Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor) library to let ESP8266 work.    
 After you downloading the zip, you can follow Sketch> Include Library> Add .ZIP Library... to install.
 
-The things you should learn from:     
+The things you should learn from it's note:     
 heartToSpeak.ino    
 ESP8266.cpp
 
