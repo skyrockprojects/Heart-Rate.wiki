@@ -29,7 +29,7 @@ The things you should learn from it's note are where you can change:
 ## 4. Upload heartToApp.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)    
 If you are looking for API KEY, here is the previous lesson information([Introduction to APIs](https://github.com/skyrockprojects/IOToThingSpeak/wiki/Introduction-to-APIs)).    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image02.png)    
-We want to use APP to get data from Thingspeak, so we use GET from "Get a Channel Feed".    
+We want to use APP to get data from Thingspeak, so we use GET from "[Get a Channel Feed](https://raw.githubusercontent.com/skyrockprojects/IOToThingSpeak/master/images/ts_3.png)".    
 
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image03.png)    
 Sometimes we use 200 for testing, and the other number represent different situation.    
