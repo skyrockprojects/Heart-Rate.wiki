@@ -26,9 +26,12 @@ The things you should learn from it's note are where you can change:
 [heartToSpeak.ino](https://github.com/skyrockprojects/Heart-Rate/blob/master/heartToSpeak/heartToSpeak.ino)    
 [ESP8266.cpp](https://github.com/skyrockprojects/Heart-Rate/blob/master/heartToSpeak/ESP8266.cpp)
 
-## 4. Upload heartToApp.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)   
-//how to change KEY and the other stuff you can change
+## 4. Upload heartToApp.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)    
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image02.png)    
+We want to use APP to get data from Thingspeak, so we use GET from "Get a Channel Feed".    
 
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image03.png)    
+Sometimes we use 200 for testing, and the other number represent different situation.    
 
 ## 5. Emulate    
 [How to install emulate](http://appinventor.mit.edu/explore/ai2/setup-emulator.html)
