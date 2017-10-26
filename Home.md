@@ -32,7 +32,7 @@ If you are looking for API KEY, here is the previous lesson information([Introdu
 We want to use APP to get data from Thingspeak, so we use GET from "[Get a Channel Feed](https://raw.githubusercontent.com/skyrockprojects/IOToThingSpeak/master/images/ts_3.png)".    
 
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image03.png)    
-Sometimes we use 200 for testing, and the other number represent different situation.    
-
+We see response codes is 200 means success, and the other number represent different situation.    
+More detail on [3.6 Response Codes](http://www.jsonrpc.org/historical/json-rpc-over-http.html)    
 ## 5. Emulate    
 [How to install emulate](http://appinventor.mit.edu/explore/ai2/setup-emulator.html)
