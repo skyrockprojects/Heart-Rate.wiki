@@ -30,6 +30,7 @@ The things you should learn from it's note are where you can change:
 If you are looking for API KEY, here is the previous lesson information([Introduction to APIs](https://github.com/skyrockprojects/IOToThingSpeak/wiki/Introduction-to-APIs)).    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image02.png)    
 We want to use APP to get data from Thingspeak, so we use GET from "[Get a Channel Feed](https://raw.githubusercontent.com/skyrockprojects/IOToThingSpeak/master/images/ts_3.png)".    
+Also, you can use [https://www.hurl.it/](https://www.hurl.it/) to test API.
 
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image03.png)    
 We see response codes is 200 means success, and the other number represent different situation.    
