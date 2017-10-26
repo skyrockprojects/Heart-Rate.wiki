@@ -23,8 +23,8 @@ You will need to install [Adafruit_Sensor](https://github.com/adafruit/Adafruit_
 After you downloading the zip, you can follow Sketch> Include Library> Add .ZIP Library... to install.
 
 The things you should learn from it's note:     
-heartToSpeak.ino    
-ESP8266.cpp
+[heartToSpeak.ino](https://github.com/skyrockprojects/Heart-Rate/blob/master/heartToSpeak/heartToSpeak.ino)    
+[ESP8266.cpp](https://github.com/skyrockprojects/Heart-Rate/blob/master/heartToSpeak/ESP8266.cpp)
 
 ## 4. Upload heartToApp.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)   
 //how to change KEY and the other stuff you can change
