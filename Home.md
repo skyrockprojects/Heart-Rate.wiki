@@ -2,7 +2,7 @@ Welcome to the Heart-Rate wiki!
 ### Table of contents
 --------
 Normal steps you will need to build a full heart rate app with sensor:    
-1. [Download](https://github.com/skyrockprojects/Heart-Rate/archive/master.zip) all Heart-Rate files
+1. [Download](https://github.com/skyrockprojects/Heart-Rate/archive/master.zip) all Heart-Rate files which include .ino, .aia
 2. Build [heart rate sensor](https://github.com/skyrockprojects/Heart-Rate/wiki/Introduction-to-Heart-Rate-Sensor) on Arduino with [wifi sensor](https://github.com/skyrockprojects/IOToThingSpeak/wiki/Arduino-to-Thingspeak)
 3. Open heartToSpeak.ino in Arduino and upload the code to port    
 4. Upload heartToApp2.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)  
