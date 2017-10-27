@@ -10,7 +10,7 @@ Normal steps you will need to build a full heart rate app with sensor:
 
 
 --------
-//(Teacher will upload heart data to Thingspeak)    
+//(Teacher will upload different datas to Thingspeak.)    
  
 ## 1. [Download](https://github.com/skyrockprojects/Heart-Rate/archive/master.zip) all Heart-Rate files    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image01.png)    
