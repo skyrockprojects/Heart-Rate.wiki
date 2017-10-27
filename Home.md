@@ -7,7 +7,7 @@ Normal steps you will need to build a full heart rate app with sensor:
 3. Open heartToSpeak.ino in Arduino and upload the code to port    
 4. Upload heartToApp2.aia to [MIT APPInventor2](http://ai2.appinventor.mit.edu/)  
 5. Embulate
-
+6. Practice 
 
 --------
 //(Teacher will upload different datas to Thingspeak.)    
@@ -40,3 +40,6 @@ And using variable to get data from list index 3.
 
 ## 5. Emulate    
 [How to install emulate](http://appinventor.mit.edu/explore/ai2/setup-emulator.html)
+
+## 6. Practice    
+Use DHT sensor's data to make a temperature or humidity APP.
