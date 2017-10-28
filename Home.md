@@ -38,6 +38,8 @@ More detail on [3.6 Response Codes](http://www.jsonrpc.org/historical/json-rpc-o
 
 And using variable to get data from list index 3.
 
+Download [this](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/myParsing/myParsing.aia)
+
 ## 5. Emulate    
 [How to install emulate](http://appinventor.mit.edu/explore/ai2/setup-emulator.html)
 
