@@ -43,9 +43,10 @@ int ESP8266::httpGet(char* temp)
   strcat(request, tail);
   //GET /update?api_key=SK197NMLSHUNN6YL&field1=temp\r\n
   Serial.println(request);
-
+```
+```C++
 // two variables
-int ESP8266::httpGet(char* temp,char* humi)
+int ESP8266::httpGet(char* temp, char* humi)
 {
   char* head = "GET /update?api_key=86G0K2C75FOKUHVL&field1=";
   char* value_sec = "&field2=";
