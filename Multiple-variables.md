@@ -67,6 +67,7 @@ int ESP8266::httpGet(char* temp, char* humi)
 
 ### 2.3 ESP8266.h    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image04.png)    
+End of public, above private
 ```C++ 
 // one variable
     int httpGet(char* temp);
