@@ -78,6 +78,9 @@ End of public, above private
 
 ## 3. Change APP inventor parsing part with more inputs    
 ### 3.1 Improve it from "add items to list"     
+One variable    
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image11.png)    
+Two variables    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image08.png)    
 
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image10.png)
