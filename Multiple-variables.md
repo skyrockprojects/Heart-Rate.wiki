@@ -27,6 +27,30 @@ Enable field2 or more fields to get more input.
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image06.png)    
 
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image07.png)    
+```C++
+// one variable
+  char* head = "GET /update?api_key=SK197NMLSHUNN6YL&field1=";
+  char* tail = "\r\n";
+  char* request = (char *) malloc(1+strlen(head)+strlen(temp)+strlen(tail));
+  strcpy(request, head);
+  strcat(request, temp);
+  strcat(request, tail);
+  
+  Serial.println(request);
+
+// two variables
+  char* head = "GET /update?api_key=86G0K2C75FOKUHVL&field1=";
+  char* value_sec = "&field2=";
+  char* tail = "\r\n";
+  char* request = (char *) malloc(1+strlen(head)+strlen(temp)+strlen(value_sec)+strlen(humi)+strlen(tail));
+  strcpy(request, head);
+  strcat(request, temp);
+  strcat(request, value_sec);
+  strcat(request, humi);
+  strcat(request, tail);
+  //GET /update?api_key=SK197NMLSHUNN6YL&field1=temp&field2=humi
+  Serial.println(request);
+```
 
 ### 2.3 ESP8266.h    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image04.png)    
