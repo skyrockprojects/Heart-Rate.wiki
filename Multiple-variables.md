@@ -14,6 +14,7 @@ Enable field2 or more fields to get more input.
 
 ## 2. Change Arduino .ino file     
 ### 2.1 .ino    
+In the loop(){}    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image05.png)    
 ```C++
 // one variable
@@ -27,8 +28,11 @@ Enable field2 or more fields to get more input.
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image06.png)    
 
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image07.png)    
+In the "int ESP8266::httpGet"
 ```C++
 // one variable
+int ESP8266::httpGet(char* temp)
+{
   char* head = "GET /update?api_key=SK197NMLSHUNN6YL&field1=";
   char* tail = "\r\n";
   char* request = (char *) malloc(1+strlen(head)+strlen(temp)+strlen(tail));
@@ -41,6 +45,8 @@ Enable field2 or more fields to get more input.
   Serial.println(request);
 
 // two variables
+int ESP8266::httpGet(char* temp,char* humi)
+{
   char* head = "GET /update?api_key=86G0K2C75FOKUHVL&field1=";
   char* value_sec = "&field2=";
   char* tail = "\r\n";
