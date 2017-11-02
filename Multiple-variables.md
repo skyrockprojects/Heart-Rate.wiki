@@ -33,9 +33,11 @@ Enable field2 or more fields to get more input.
   char* tail = "\r\n";
   char* request = (char *) malloc(1+strlen(head)+strlen(temp)+strlen(tail));
   strcpy(request, head);
+  //GET /update?api_key=SK197NMLSHUNN6YL&field1=
   strcat(request, temp);
-  strcat(request, tail);
   //GET /update?api_key=SK197NMLSHUNN6YL&field1=temp  
+  strcat(request, tail);
+  //GET /update?api_key=SK197NMLSHUNN6YL&field1=temp\r\n
   Serial.println(request);
 
 // two variables
@@ -44,11 +46,15 @@ Enable field2 or more fields to get more input.
   char* tail = "\r\n";
   char* request = (char *) malloc(1+strlen(head)+strlen(temp)+strlen(value_sec)+strlen(humi)+strlen(tail));
   strcpy(request, head);
+  //GET /update?api_key=SK197NMLSHUNN6YL&field1=
   strcat(request, temp);
+  //GET /update?api_key=SK197NMLSHUNN6YL&field1=temp
   strcat(request, value_sec);
+  //GET /update?api_key=SK197NMLSHUNN6YL&field1=temp&field2=
   strcat(request, humi);
-  strcat(request, tail);
   //GET /update?api_key=SK197NMLSHUNN6YL&field1=temp&field2=humi
+  strcat(request, tail);
+  //GET /update?api_key=SK197NMLSHUNN6YL&field1=temp&field2=humi\r\n
   Serial.println(request);
 ```
 
