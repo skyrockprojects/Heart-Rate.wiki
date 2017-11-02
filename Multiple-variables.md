@@ -35,7 +35,7 @@ Enable field2 or more fields to get more input.
   strcpy(request, head);
   strcat(request, temp);
   strcat(request, tail);
-  
+  //GET /update?api_key=SK197NMLSHUNN6YL&field1=temp  
   Serial.println(request);
 
 // two variables
