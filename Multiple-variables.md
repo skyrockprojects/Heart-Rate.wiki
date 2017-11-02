@@ -14,9 +14,15 @@ Enable field2 or more fields to get more input.
 
 ## 2. Change Arduino .ino file     
 ### 2.1 .ino    
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image05.png)    
 
 ### 2.2 ESP8266.cpp    
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image06.png)    
+
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image07.png)    
 
 ### 2.3 ESP8266.h    
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image04.png)    
+
 
 ## 3. Change APP inventor parsing part with more inputs    
