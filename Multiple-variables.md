@@ -77,3 +77,10 @@ End of public, above private
 ```
 
 ## 3. Change APP inventor parsing part with more inputs    
+### 3.1 Improve it from "add items to list"     
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image08.png)    
+
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image10.png)
+
+### 3.2 Get data from the list
+![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image09.png)
