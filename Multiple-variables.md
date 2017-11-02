@@ -15,11 +15,11 @@ Enable field2 or more fields to get more input.
 ## 2. Change Arduino .ino file     
 ### 2.1 .ino    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image05.png)    
-,,, C++    
+```arduino
 wifi.httpGet(dtostrf(temp, 3, 2, result_a));
 wifi.httpGet(dtostrf(temp, 3, 2, result_a),dtostrf(humi, 3, 2, result_b)); 
 
-
+``` 
 ### 2.2 ESP8266.cpp    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image06.png)    
 
