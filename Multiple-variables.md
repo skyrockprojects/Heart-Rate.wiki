@@ -2,8 +2,9 @@
 --------
 Normal steps you will need to add more input from sensors:     
 1. Change Thingspeak with more input
-2. Change Arduino .ino file
+2. Change coding files
 3. Change APP inventor parsing part with more inputs
+4. Practices    
 
 --------
 
@@ -12,7 +13,7 @@ Normal steps you will need to add more input from sensors:
 Enable field2 or more fields to get more input.    
 ![](https://github.com/skyrockprojects/IOToThingSpeak/blob/master/images/ts_2.png)    
 
-## 2. Change Arduino .ino file     
+## 2. Change coding files     
 ### 2.1 .ino    
 In the loop(){}    
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image05.png)    
@@ -87,3 +88,7 @@ Two variables
 
 ### 3.2 Get data from the list
 ![](https://github.com/skyrockprojects/Heart-Rate/blob/master/asset/image09.png)
+
+
+## 4. Practices    
+### 4.1  
